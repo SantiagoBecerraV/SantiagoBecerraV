@@ -1,0 +1,391 @@
+{
+  "url": "http://127.0.0.1:4174/",
+  "bootReadyMs": 2442,
+  "document": {
+    "title": "Santiago Becerra Vásquez — Junior Software Developer",
+    "description": "Portafolio de Santiago Becerra Vásquez, desarrollador de software junior enfocado en código y automatización.",
+    "lang": "es",
+    "h1": 1,
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "footer": 1
+    },
+    "favicon": true,
+    "social": true,
+    "canonical": null,
+    "duplicateIds": [],
+    "unnamed": [],
+    "anchors": [
+      {
+        "href": "#contenido",
+        "exists": true
+      },
+      {
+        "href": "#inicio",
+        "exists": true
+      },
+      {
+        "href": "#perfil",
+        "exists": true
+      },
+      {
+        "href": "#proyectos",
+        "exists": true
+      },
+      {
+        "href": "#trayectoria",
+        "exists": true
+      },
+      {
+        "href": "#contacto",
+        "exists": true
+      },
+      {
+        "href": "#proyectos",
+        "exists": true
+      },
+      {
+        "href": "#proyectos",
+        "exists": true
+      },
+      {
+        "href": "#inicio",
+        "exists": true
+      }
+    ],
+    "canvasHidden": true,
+    "demoText": "Vista de demostración: el envío aún no está habilitado.",
+    "overflow": false
+  },
+  "performance": {
+    "navigation": {
+      "response": 9.4,
+      "domInteractive": 23.7,
+      "load": 376.7,
+      "transfer": 1352,
+      "encoded": 1052,
+      "decoded": 2710
+    },
+    "resources": [
+      {
+        "name": "/assets/index-rVG9dCT3.js",
+        "host": "127.0.0.1:4174",
+        "duration": 28.6,
+        "transfer": 79761,
+        "encoded": 79461,
+        "decoded": 256089,
+        "initiator": "script"
+      },
+      {
+        "name": "/assets/rolldown-runtime-XKyaHtl9.js",
+        "host": "127.0.0.1:4174",
+        "duration": 13.3,
+        "transfer": 1026,
+        "encoded": 726,
+        "decoded": 726,
+        "initiator": "other"
+      },
+      {
+        "name": "/assets/index-DVRZM9zG.css",
+        "host": "127.0.0.1:4174",
+        "duration": 15.6,
+        "transfer": 7234,
+        "encoded": 6934,
+        "decoded": 30263,
+        "initiator": "link"
+      },
+      {
+        "name": "/css2",
+        "host": "fonts.googleapis.com",
+        "duration": 287.7,
+        "transfer": 952,
+        "encoded": 652,
+        "decoded": 8636,
+        "initiator": "css"
+      },
+      {
+        "name": "/assets/three.module-CDe0NYHl.js",
+        "host": "127.0.0.1:4174",
+        "duration": 95.5,
+        "transfer": 186626,
+        "encoded": 186326,
+        "decoded": 743350,
+        "initiator": "script"
+      },
+      {
+        "name": "/assets/Experience-CK6CRwhb.js",
+        "host": "127.0.0.1:4174",
+        "duration": 21.7,
+        "transfer": 82521,
+        "encoded": 82221,
+        "decoded": 267583,
+        "initiator": "script"
+      },
+      {
+        "name": "/models/world-accents-v1.glb",
+        "host": "127.0.0.1:4174",
+        "duration": 7.2,
+        "transfer": 76992,
+        "encoded": 76692,
+        "decoded": 76692,
+        "initiator": "fetch"
+      },
+      {
+        "name": "/models/santiago-mini-v1.glb",
+        "host": "127.0.0.1:4174",
+        "duration": 10.5,
+        "transfer": 375920,
+        "encoded": 375620,
+        "decoded": 375620,
+        "initiator": "fetch"
+      }
+    ],
+    "raf": {
+      "median": 5,
+      "p95": 20
+    },
+    "heap": 16272892
+  },
+  "rooms": [
+    {
+      "direction": 1,
+      "progress": 0.04,
+      "clip": "wave",
+      "yaw": 0,
+      "head": [
+        -0.00001230911594133504,
+        0,
+        0,
+        0.9999999999242428
+      ]
+    },
+    {
+      "direction": 1,
+      "progress": 0.23,
+      "clip": "idle",
+      "yaw": -0.7363139945351528,
+      "head": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "direction": 1,
+      "progress": 0.39,
+      "clip": "point",
+      "yaw": -0.7535457649219711,
+      "head": [
+        -0.000023321901865442165,
+        0,
+        -0.07946639565074641,
+        0.9968375451488412
+      ]
+    },
+    {
+      "direction": 1,
+      "progress": 0.55,
+      "clip": "sit",
+      "yaw": -3.0815280522409894,
+      "head": [
+        -6.834980414582574e-8,
+        0,
+        -0.00017180160564808688,
+        0.9999999852421019
+      ]
+    },
+    {
+      "direction": 1,
+      "progress": 0.6,
+      "clip": "type",
+      "yaw": -3.1403109108438656,
+      "head": [
+        -6.738017615955565e-11,
+        0,
+        -2.8205318133326454e-7,
+        0.99999999999996
+      ]
+    },
+    {
+      "direction": 1,
+      "progress": 0.66,
+      "clip": "stand",
+      "yaw": -3.1415547905303787,
+      "head": [
+        0,
+        0,
+        -7.962004043598556e-10,
+        1
+      ]
+    },
+    {
+      "direction": 1,
+      "progress": 0.8,
+      "clip": "idle",
+      "yaw": -0.8030122420196771,
+      "head": [
+        -0.005545899052453578,
+        0,
+        -1.226121671622839e-12,
+        0.9999846213835991
+      ]
+    },
+    {
+      "direction": 1,
+      "progress": 0.97,
+      "clip": "wave",
+      "yaw": -0.020101007921903533,
+      "head": [
+        -0.000035703238730722846,
+        0,
+        -2.626379278852294e-15,
+        0.9999999993626394
+      ]
+    },
+    {
+      "direction": -1,
+      "progress": 0.97,
+      "clip": "wave",
+      "yaw": -0.0005987985542680234,
+      "head": [
+        -6.820001975001001e-8,
+        0,
+        -7.518461102425596e-18,
+        0.9999999999999977
+      ]
+    },
+    {
+      "direction": -1,
+      "progress": 0.8,
+      "clip": "idle",
+      "yaw": -0.7348469801451551,
+      "head": [
+        0,
+        0,
+        -1.1394340165159716e-20,
+        1
+      ]
+    },
+    {
+      "direction": -1,
+      "progress": 0.66,
+      "clip": "stand",
+      "yaw": -3.0796610399187667,
+      "head": [
+        -0.000006771688273006884,
+        0,
+        -2.5556036762737132e-23,
+        0.999999999977072
+      ]
+    },
+    {
+      "direction": -1,
+      "progress": 0.6,
+      "clip": "type",
+      "yaw": -3.1397455278606636,
+      "head": [
+        -9.184858368906928e-8,
+        0,
+        -7.330488959872224e-26,
+        0.9999999999999958
+      ]
+    },
+    {
+      "direction": -1,
+      "progress": 0.55,
+      "clip": "sit",
+      "yaw": -3.141550243510636,
+      "head": [
+        -1.9876233830493632e-10,
+        0,
+        -1.359629731363744e-28,
+        1
+      ]
+    },
+    {
+      "direction": -1,
+      "progress": 0.39,
+      "clip": "point",
+      "yaw": -0.8153466794467933,
+      "head": [
+        -1.481883171679808e-13,
+        0,
+        -0.07945502815208062,
+        0.9968384515563956
+      ]
+    },
+    {
+      "direction": -1,
+      "progress": 0.23,
+      "clip": "idle",
+      "yaw": -0.7554747040121769,
+      "head": [
+        0,
+        0,
+        -0.00018610039833447624,
+        0.9999999826833207
+      ]
+    },
+    {
+      "direction": -1,
+      "progress": 0.04,
+      "clip": "wave",
+      "yaw": -0.019484689714695837,
+      "head": [
+        -0.000025031033121926003,
+        0,
+        -3.784339635869905e-7,
+        0.9999999996866522
+      ]
+    }
+  ],
+  "stableHead": {
+    "x": 2.198609706856775,
+    "yaw": 0.07850798667785838,
+    "heading": 0.07850798667785838,
+    "clip": "idle",
+    "head": [
+      1.4900431331945e-8,
+      0.000003625408879539502,
+      5.402015606015703e-14,
+      0.9999999999934281
+    ],
+    "weights": [
+      1,
+      5.612822275331747e-33,
+      4.040518707588086e-32,
+      5.218094675754475e-41,
+      9.66848442325241e-44,
+      2.67053242748495e-38,
+      2.7750503495488095e-46
+    ]
+  },
+  "terminal": {
+    "open": true,
+    "entries": 6,
+    "focus": "terminal-command"
+  },
+  "objectSecret": "Un pequeño detalle enciende nuevas ideas.",
+  "invalidForm": {
+    "status": "Revisa los campos: nombre, correo válido, asunto y mensaje de al menos 10 caracteres.",
+    "focus": "name"
+  },
+  "preferences": {
+    "lang": "en",
+    "theme": "light",
+    "title": "Santiago Becerra Vásquez — Junior Software Developer"
+  },
+  "mobile": {
+    "overflow": false,
+    "width": 390
+  },
+  "htmlFallback": {
+    "canvas": false,
+    "map": true
+  },
+  "exceptions": [],
+  "failedRequests": [],
+  "badResponses": []
+}
