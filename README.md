@@ -1,51 +1,134 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="SBV visual identity: Ideas into systems. Backend, web and automation." />
-</p>
+<div align="center">
 
-# Santiago Becerra Vásquez
+<img src="assets/hero.svg" width="100%" alt="SBV — Software maker. Backend, interfaces and automation." />
 
-**Junior software developer in training** · Bucaramanga, Colombia · Studying software development at Campuslands
+### SOFTWARE DEVELOPMENT · BUCARAMANGA, COLOMBIA
 
-I build practical web experiences, APIs and data-driven tools. I am especially interested in backend development and application security, and I like following a problem from the data model through to the interface people actually use.
+<a href="https://sbv-portfolio-nu.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0B1726?style=for-the-badge&logo=vercel&logoColor=7CE7F0" alt="Portfolio"/></a>
+<a href="https://sbv-portfolio-nu.vercel.app/cv/Santiago_Becerra_CV_EN.pdf"><img src="https://img.shields.io/badge/RESUME-0B1726?style=for-the-badge&logo=readthedocs&logoColor=91B9FF" alt="Resume"/></a>
+<a href="mailto:santybv080920@gmail.com"><img src="https://img.shields.io/badge/CONTACT-0B1726?style=for-the-badge&logo=gmail&logoColor=7CE7F0" alt="Email"/></a>
 
-[Explore my portfolio](https://sbv-portfolio-nu.vercel.app) · [View my résumé](https://sbv-portfolio-nu.vercel.app/cv/Santiago_Becerra_CV_EN.pdf) · [Email me](mailto:santybv080920@gmail.com)
+</div>
 
-## Selected work
+<br/>
 
-### 01 / [RIOLA — streetwear catalog](https://github.com/SantiagoBecerraV/Catalogo_virtual_Demo_Prueba)
+<table>
+<tr>
+<td width="57%" valign="top">
 
-A catalog for a real clothing venture in Bucaramanga. It uses semantic HTML, modular JavaScript and responsive CSS, with optimized images and a catalog sync script to make updates easier. [Open the live catalog](https://santiagobecerrav.github.io/Catalogo_virtual_Demo_Prueba/).
+## &nbsp;01 / About
 
-`JavaScript` · `HTML` · `CSS` · `Python automation`
+### Santiago Becerra Vásquez
 
-### 02 / [Frescura Total — inventory system](https://github.com/SantiagoBecerraV/Simulador_Stock_Tienda_avanzado_Java)
+**Junior Software Developer in training** at Campuslands. I like turning practical needs into thoughtful interfaces, reliable APIs and data models that make sense.
 
-A **collaborative** Java and MySQL console system for perishable inventory. It connects products, lots, expiry-based FEFO rotation, sales and delivery workflows. Its PDF invoice and QR features are demonstrative, not a production tax system.
+My focus is **backend and full stack development**, with a growing interest in application security, architecture and applied AI. I bring discipline, curiosity and clear communication to the work.
 
-`Java 17` · `MySQL` · `Maven`
+**Currently building:** a portfolio with a custom 3D environment, an inventory system in Java, and web tools for real use.
 
-### 03 / [Personal 3D portfolio](https://sbv-portfolio-nu.vercel.app)
+</td>
+<td width="43%" valign="top">
 
-An interactive portfolio built with React, TypeScript and Three.js. I use a navigable 3D environment, motion and small interactions to present my work, with an accessible HTML experience when WebGL is unavailable.
+## &nbsp;02 / Toolkit
 
-`React` · `TypeScript` · `Three.js` · `React Three Fiber`
+**BACKEND**  
+Java · Spring Boot · Spring Security  
+JPA / Hibernate · JWT · Python · FastAPI
 
-### 04 / [Campus API Segura — authentication study](https://github.com/SantiagoBecerraV/JWT_fasta_api)
+**WEB**  
+JavaScript · HTML · CSS · React · TypeScript
 
-A focused FastAPI project with password hashing, JWT-based sign-in and protected routes. It stores users in memory, so it is a learning implementation rather than a production identity service.
+**DATA**  
+MySQL · PostgreSQL
 
-`Python` · `FastAPI` · `JWT` · `Argon2`
+**WORKFLOW**  
+Git · GitHub · Docker · n8n  
+Postman · Swagger
 
-## What I work with
+<sub>Architecture, security and AI are active learning areas.</sub>
 
-**Hands-on:** Java, Spring Boot, Spring Security, JPA/Hibernate and JWT; Python and FastAPI; JavaScript, HTML and CSS; MySQL and PostgreSQL. I use Git, GitHub, Docker, n8n, Postman and Swagger in development workflows.
+</td>
+</tr>
+</table>
 
-**Currently deepening:** software architecture, secure backend design and applied AI in development through projects and code reviews.
+## &nbsp;03 / Selected work
 
-In collaborative coursework, I have worked on **CampusTech Hub** (Spring Security authentication, authorization, JWT, 401/403 handling and security tests) and **Sistema Comida** (a Spring Boot REST API with DTOs, validation and persistence). Public source links for these projects are currently unavailable.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Beyond the code
+<a href="https://github.com/SantiagoBecerraV/Catalogo_virtual_Demo_Prueba"><img src="https://img.shields.io/badge/01%20%E2%80%94%20RIOLA-0B1726?style=for-the-badge&logo=github&logoColor=7CE7F0" alt="RIOLA source"/></a>
 
-I value clear communication, disciplined learning and careful problem solving. I enjoy working with others, explaining technical decisions and improving a solution after the first version works.
+### A real-world clothing catalog
 
-**Let's connect:** [email](mailto:santybv080920@gmail.com) · [portfolio](https://sbv-portfolio-nu.vercel.app) · [GitHub](https://github.com/SantiagoBecerraV)
+Responsive catalog for a streetwear venture in Bucaramanga. Lightweight frontend, optimized image delivery, clear browsing and a small Python workflow to keep designs in sync.
+
+**HTML · CSS · JavaScript · Python**
+
+[Open the live catalog ↗](https://santiagobecerrav.github.io/Catalogo_virtual_Demo_Prueba/)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://sbv-portfolio-nu.vercel.app"><img src="https://img.shields.io/badge/02%20%E2%80%94%20PORTFOLIO-0B1726?style=for-the-badge&logo=vercel&logoColor=91B9FF" alt="Portfolio"/></a>
+
+### A portfolio with a world of its own
+
+Interactive 3D portfolio built with React, TypeScript and Three.js. Room-scale scenes, an animated character, scroll-linked motion and an accessible HTML path when WebGL is unavailable.
+
+**React · TypeScript · Three.js · R3F**
+
+[Explore the experience ↗](https://sbv-portfolio-nu.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/SantiagoBecerraV/Simulador_Stock_Tienda_avanzado_Java"><img src="https://img.shields.io/badge/03%20%E2%80%94%20FRESCURA%20TOTAL-0B1726?style=for-the-badge&logo=java&logoColor=F6C96B" alt="Frescura Total source"/></a>
+
+### Software for perishable inventory
+
+Collaborative Java and MySQL console application linking product records, lot tracking, FEFO expiry rotation, sales and delivery routes. Invoice PDF and QR are demonstrative.
+
+**Java 17 · MySQL · Maven**
+
+[Inspect the repository ↗](https://github.com/SantiagoBecerraV/Simulador_Stock_Tienda_avanzado_Java)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/SantiagoBecerraV/JWT_fasta_api"><img src="https://img.shields.io/badge/04%20%E2%80%94%20CAMPUS%20API-0B1726?style=for-the-badge&logo=fastapi&logoColor=7CE7F0" alt="Campus API source"/></a>
+
+### Authentication, made tangible
+
+A focused FastAPI learning project: secure password hashing, JWT sign-in and protected routes. User data is in memory, so this project is for learning rather than production.
+
+**Python · FastAPI · JWT · Argon2**
+
+[Inspect the repository ↗](https://github.com/SantiagoBecerraV/JWT_fasta_api)
+
+</td>
+</tr>
+</table>
+
+## &nbsp;04 / Building in teams
+
+| Project | My contribution |
+|:--|:--|
+| **CampusTech Hub** | Spring Security · Authentication and authorization · JWT · 401/403 handling · Security tests |
+| **Sistema Comida** | Spring Boot REST API · Entity relationships · DTOs · Validation · Persistence |
+
+<sub>Coursework projects. Public source links are not available yet.</sub>
+
+<br/>
+
+<div align="center">
+
+### GOOD SOFTWARE IS BUILT ONE CLEAR DECISION AT A TIME.
+
+[Portfolio](https://sbv-portfolio-nu.vercel.app) &nbsp;·&nbsp; [GitHub](https://github.com/SantiagoBecerraV) &nbsp;·&nbsp; [Email](mailto:santybv080920@gmail.com)
+
+<sub>Open to learning, collaboration and junior opportunities.</sub>
+
+</div>
