@@ -73,7 +73,7 @@ Catálogo adaptable para un emprendimiento de ropa en Bucaramanga. Interfaz lige
 
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
 
-[Ver catálogo en vivo ↗](https://santiagobecerrav.github.io/Catalogo_virtual_Demo_Prueba/)
+[Ver catálogo en vivo ↗](riolaoficial.com)
 
 </td>
 <td width="50%" valign="top">
