@@ -16,6 +16,12 @@
 
 <img src="assets/heroes/s3.svg" width="100%" alt="03 Archivo de misiones"/>
 
+<a href="https://navealaderiva.vercel.app"><img src="assets/heroes/m7.svg" width="100%" alt="Nave a la deriva: juego 3D para aprender a programar con JavaScript"/></a>
+
+Repara una nave escribiendo código antes de quedarte sin oxígeno: 5 niveles y 15 ejercicios. Mi primer videojuego: puse las ideas, dirigí las pruebas y conecté las piezas, y el código lo escribió Claude Code.
+
+[Jugar ↗](https://navealaderiva.vercel.app) · [Código](https://github.com/SantiagoBecerraV/NAVE_A_LA_DERIVA_DEMO)
+
 <table>
 <tr>
 <td width="50%" valign="top">
